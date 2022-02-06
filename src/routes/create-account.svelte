@@ -1,4 +1,5 @@
 <script lang="ts">
+  import CreateAccount from '$lib/Forms/CreateAccount.svelte'
   import Meta from '$lib/Meta.svelte'
   import Page from '$lib/Regular/Page.svelte'
   import { setContext } from 'svelte'
@@ -13,7 +14,9 @@
 />
 
 <Page>
-  <h1 class="text-5xl font-extrabold mb-2">Create an account to start playing!</h1>
+  <h1 class="text-5xl font-extrabold mb-2">Sign Up</h1>
+  <p class="text-xl mb-4">Create an account to play free poker.</p>
+  <CreateAccount />
 </Page>
 
 <style lang="postcss">
